@@ -199,7 +199,7 @@ curl --show-headers --request POST --url http://127.0.0.1:8000/mcp --header "Con
 ```
 {
   "jsonrpc": "2.0",
-  "id": 69,
+  "id": 7,
   "method": "tools/call",
   "params": {
     "name": "lookup_club_room",
@@ -217,7 +217,7 @@ server: uvicorn
 content-type: application/json
 content-length: 176
 
-{"jsonrpc":"2.0","id":69,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
+{"jsonrpc":"2.0","id":7,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
 ```
 ## 8. Контейнер на ВМ
 
